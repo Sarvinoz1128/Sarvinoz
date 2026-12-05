@@ -1,0 +1,20 @@
+# Dependencies & build outputs
+frontend/node_modules/
+frontend/dist/
+backend/maktab-server
+backend/maktab-server.exe
+backend/*.exe
+
+# SQLite database files
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+*.db
+*.db-shm
+*.db-wal
+
+# Environment & IDE files
+.env
+.env.*
+.DS_Store
+Thumbs.db
